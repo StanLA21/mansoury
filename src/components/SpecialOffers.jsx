@@ -3,19 +3,19 @@
 const topOffers = [
     {
         id: "1",
-        img: '/products/products-big/microwave.png',
+        img: 'products/products-big/microwave.png',
         description: 'Quick and Hot',
         discount: '30% OFF'
     },
     {
         id: "2",
-        img: '/products/products-big/kitchenware.png',
+        img: 'products/products-big/kitchenware.png',
         description: 'Kitchenware from Top Brands',
         discount: '30% OFF'
     },
     {
         id: "3",
-        img: '/products/products-big/travel.png',
+        img: 'products/products-big/travel.png',
         description: 'Travel with Quality',
         discount: '25% OFF'
     },
@@ -25,13 +25,13 @@ const topOffers = [
 const bottomOffers = [
     {
         id: "4",
-        img: '/products/products-big/fridge.png',
+        img: 'products/products-big/fridge.png',
         description: 'Cool and High-Quality Refrigerators and Freezers',
         discount: '30% OFF'
     },
     {
         id: "5",
-        img: '/products/products-big/washing-machine.png',
+        img: 'products/products-big/washing-machine.png',
         description: 'Clean and Gleaming Clothes',
         discount: '30% OFF'
     },

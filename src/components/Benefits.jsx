@@ -1,25 +1,25 @@
 const benefitsData = [
     {
         id:'1',
-        icon:'/ui-icons/support.svg',
+        icon:'ui-icons/support.svg',
         description:'Dedicated Support Team',
         name:'Online Support'
     },
     {
         id:'2',
-        icon:'/ui-icons/shipping.svg',
+        icon:'ui-icons/shipping.svg',
         description:'Purchases Over $100',
         name:'Free Shipping'
     },
     {
         id:'3',
-        icon:'/ui-icons/shopping.svg',
+        icon:'ui-icons/shopping.svg',
         description:'24/7 Purchasing',
         name:'Timeless Shopping'
     },
     {
         id:'4',
-        icon:'/ui-icons/returns.svg',
+        icon:'ui-icons/returns.svg',
         description:'No-Questions-Asked Returns',
         name:'Product Returns'
     },

@@ -18,10 +18,10 @@ const footerData = [
         social: {
             title: 'Follow us on social media',
             icons: [
-                { id: 'twitter', icon: '/social-icons/twitter.svg', href: '#', label: 'Twitter' },
-                { id: 'facebook', icon: '/social-icons/facebook.svg', href: '#', label: 'Facebook' },
-                { id: 'linkedin', icon: '/social-icons/linkedin.svg', href: '#', label: 'LinkedIn' },
-                { id: 'instagram', icon: '/social-icons/instagram.svg', href: '#', label: 'Instagram' },
+                { id: 'twitter', icon: 'social-icons/twitter.svg', href: '#', label: 'Twitter' },
+                { id: 'facebook', icon: 'social-icons/facebook.svg', href: '#', label: 'Facebook' },
+                { id: 'linkedin', icon: 'social-icons/linkedin.svg', href: '#', label: 'LinkedIn' },
+                { id: 'instagram', icon: 'social-icons/instagram.svg', href: '#', label: 'Instagram' },
             ],
         },
     },

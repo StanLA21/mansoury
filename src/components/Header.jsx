@@ -8,15 +8,15 @@ import { InputMask } from "@react-input/mask"
 const promoSocialData = [
     {
         name: 'facebook',
-        icon: '/social-icons/facebook.svg',
+        icon: 'social-icons/facebook.svg',
     },
     {
         name: 'instagram',
-        icon: '/social-icons/instagram.svg',
+        icon: 'social-icons/instagram.svg',
     },
     {
         name: 'twitter',
-        icon: '/social-icons/twitter.svg',
+        icon: 'social-icons/twitter.svg',
     },
 ]
 
@@ -179,8 +179,8 @@ function Header({ cart, setCart, addToCart, toggleCart, isCartOpen, increaseQuan
                     {!isBelow950 && <PromoSocial />}
                     <span className="promo__discount">Winter is coming! 50% off for new year</span>
                     {!isBelow768 && (<div className="promo__info">
-                        <a href="tel:(+98) 253-1189" className="promo__info-link"><img src="/ui-icons/phone.svg" alt="" />(+98) 253-1189</a>
-                        <a href="mailto:pigmentagency@gmail.com" target="_blank" className="promo__info-link"><img src="/ui-icons/email.svg" alt="" /> pigmentagency@gmail.com</a>
+                        <a href="tel:(+98) 253-1189" className="promo__info-link"><img src="ui-icons/phone.svg" alt="" />(+98) 253-1189</a>
+                        <a href="mailto:pigmentagency@gmail.com" target="_blank" className="promo__info-link"><img src="ui-icons/email.svg" alt="" /> pigmentagency@gmail.com</a>
                     </div>)}
                 </div>
             </div>
@@ -200,19 +200,19 @@ function Header({ cart, setCart, addToCart, toggleCart, isCartOpen, increaseQuan
                         </ul>
                         {isBelow950 && <PromoSocial />}
                         {isBelow768 && (<div className="promo__info">
-                            <a href="tel:(+98) 253-1189" className="promo__info-link"><img src="/ui-icons/phone.svg" alt="" />(+98) 253-1189</a>
-                            <a href="mailto:pigmentagency@gmail.com" type="email" target="_blank" className="promo__info-link"><img src="/ui-icons/email.svg" alt="" /> pigmentagency@gmail.com</a>
+                            <a href="tel:(+98) 253-1189" className="promo__info-link"><img src="ui-icons/phone.svg" alt="" />(+98) 253-1189</a>
+                            <a href="mailto:pigmentagency@gmail.com" type="email" target="_blank" className="promo__info-link"><img src="ui-icons/email.svg" alt="" /> pigmentagency@gmail.com</a>
                         </div>)}
                     </nav>
                     <div className={`main__actions ${isMenuOpen ? 'hide' : ''}`}>
                         <button type="button" disabled className="main__actions-btn main__actions-btn--reg">
-                            <img src="/ui-icons/login.svg" alt="" />Register / Login</button>
+                            <img src="ui-icons/login.svg" alt="" />Register / Login</button>
                         <button type="button" className={`main__actions-btn main__actions-cart main__actions-btn--square ${isCartOpen ? 'active' : ''}`} onClick={toggleCart}>
                             <span className="main__actions-counter">{cart.length}</span>
-                            <img src="/ui-icons/cart.svg" alt="" />
+                            <img src="ui-icons/cart.svg" alt="" />
                         </button>
                         <button type="button" className="main__actions-btn main__actions-btn--square">
-                            <img src="/ui-icons/search.svg" alt="" />
+                            <img src="ui-icons/search.svg" alt="" />
                         </button>
                     </div>
                 </div>
@@ -233,7 +233,7 @@ function Header({ cart, setCart, addToCart, toggleCart, isCartOpen, increaseQuan
                                         <span className="card__name">{item.name}</span>
                                         <div className="card__buy">
                                             <p className="card__price-current">{item.priceCurrent}<span>$</span><span className="card__price-was">{item.priceWas}</span></p>
-                                            <button type="button" className="card__buy-cart"><img src="/ui-icons/cart-white.svg" alt="" /></button>
+                                            <button type="button" className="card__buy-cart"><img src="ui-icons/cart-white.svg" alt="" /></button>
                                         </div>
                                     </div>
                                     <div className="cart__actions">

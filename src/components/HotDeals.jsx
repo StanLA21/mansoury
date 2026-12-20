@@ -18,7 +18,7 @@ function HotDeals({ favorites, toggleFavorite, addToCart }) {
 
 
     useEffect(() => {
-        fetch("/products.json")
+        fetch(`${import.meta.env.BASE_URL}products.json`)
             .then(res => res.json())
             .then(data => { console.log(data); setProducts(data); setIsLoading(false); })
             .catch(err => { setError(err.message); setIsLoading(false); })
@@ -90,7 +90,7 @@ function HotDeals({ favorites, toggleFavorite, addToCart }) {
                                         <span className="card__name">{item.name}</span>
                                         <div className="card__buy">
                                             <p className="card__price-current">{item.priceCurrent}<span>$</span><span className="card__price-was">{item.priceWas}</span></p>
-                                            <button type="button" className="card__buy-cart" onClick={()=> addToCart(item)}><img src="/ui-icons/cart-white.svg" alt="" /></button>
+                                            <button type="button" className="card__buy-cart" onClick={()=> addToCart(item)}><img src="ui-icons/cart-white.svg" alt="" /></button>
                                         </div>
                                     </div>
                                 </div >
@@ -98,8 +98,8 @@ function HotDeals({ favorites, toggleFavorite, addToCart }) {
                         ))}
                     </Swiper>
                     <div className="deals__btn">
-                        <button type="button" className="deals-next"><img src="/ui-icons/slider-arrow.svg" alt="" /></button>
-                        <button type="button" className="deals-prev"><img src="/ui-icons/slider-arrow.svg" alt="" /></button>
+                        <button type="button" className="deals-next"><img src="ui-icons/slider-arrow.svg" alt="" /></button>
+                        <button type="button" className="deals-prev"><img src="ui-icons/slider-arrow.svg" alt="" /></button>
                     </div>
                 </div>
             </div>

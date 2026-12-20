@@ -6,17 +6,17 @@ import 'swiper/css/pagination';
 const sliderData = [
     {
         id: '1',
-        img: '/hero-slide/slide.png',
+        img: 'hero-slide/slide.png',
         title: 'Enhance Your Home with convenience and Style',
     },
     {
         id: '2',
-        img: '/hero-slide/slide.png',
+        img: 'hero-slide/slide.png',
         title: 'Enhance Your Home with convenience and Style',
     },
     {
         id: '3',
-        img: '/hero-slide/slide.png',
+        img: 'hero-slide/slide.png',
         title: 'Enhance Your Home with convenience and Style',
     },
 ]
