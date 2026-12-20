@@ -46,7 +46,7 @@ function HotDeals({ favorites, toggleFavorite, addToCart }) {
                     <h2 className="deals__title">Discover Hot Deals for Your Home!</h2>
                     <span className="deals__line"></span>
                     <p className="deals__text">In Mansoury, daily you can find the highest discounts across all categories and products available on the website.</p>
-                    <a href="#" className="deals__link-btn">Show All Products <img src="/ui-icons/link-arrow.svg" alt="" /></a>
+                    <a href="#" className="deals__link-btn">Show All Products <img src="ui-icons/link-arrow.svg" alt="" /></a>
                 </div>
                 <div className="deals__slider-block">
                     <Swiper className="deals__slider"
