@@ -4,76 +4,76 @@
         "name": "Bosch 300 Series SHEM63W55N",
         "priceCurrent":"998",
         "priceWas": "1200$",
-        "image": "/products/dishwasher.png"
+        "image": "products/dishwasher.png"
     },
     {
         "id":"2",
         "name": "Bosch 300 Series SHEM63W55N",
         "priceCurrent":"998",
         "priceWas": "1200$",
-        "image": "/products/fridge-2.png"
+        "image": "products/fridge-2.png"
     },
     {
         "id":"3",
         "name": "Bosch 300 Series SHEM63W55N",
         "priceCurrent":"998",
         "priceWas": "1200$",
-        "image": "/products/fridge.png"
+        "image": "products/fridge.png"
     },
     {
         "id":"4",
         "name": "Bosch 300 Series SHEM63W55N",
         "priceCurrent":"998",
         "priceWas": "1200$",
-        "image": "/products/kitchenware-2.png"
+        "image": "products/kitchenware-2.png"
     },
     {
         "id":"5",
         "name": "Bosch 300 Series SHEM63W55N",
         "priceCurrent":"998",
         "priceWas": "1200$",
-        "image": "/products/kitchenware.png"
+        "image": "products/kitchenware.png"
     },
     {
         "id":"6",
         "name": "Bosch 300 Series SHEM63W55N",
         "priceCurrent":"998",
         "priceWas": "1200$",
-        "image": "/products/microwave-2.png"
+        "image": "products/microwave-2.png"
     },
     {
         "id":"7",
         "name": "Bosch 300 Series SHEM63W55N",
         "priceCurrent":"998",
         "priceWas": "1200$",
-        "image": "/products/microwave-3.png"
+        "image": "products/microwave-3.png"
     },
     {
         "id":"8",
         "name": "Bosch 300 Series SHEM63W55N",
         "priceCurrent":"998",
         "priceWas": "1200$",
-        "image": "/products/microwave-4.png"
+        "image": "products/microwave-4.png"
     },
     {
         "id":"9",
         "name": "Bosch 300 Series SHEM63W55N",
         "priceCurrent":"998",
         "priceWas": "1200$",
-        "image": "/products/microwave.png"
+        "image": "products/microwave.png"
     },
     {
         "id":"10",
         "name": "Bosch 300 Series SHEM63W55N",
         "priceCurrent":"998",
         "priceWas": "1200$",
-        "image": "/products/washing-machine-2.png"
+        "image": "products/washing-machine-2.png"
     },
     {
         "id":"11",
         "name": "Bosch 300 Series SHEM63W55N",
         "priceCurrent":"998",
         "priceWas": "1200$",
-        "image": "/products/washing-machine.png"
+        "image": "products/washing-machine.png"
     }
 ]
