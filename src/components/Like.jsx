@@ -98,7 +98,7 @@ function Like({ favorites, toggleFavorite, addToCart }) {
                                             <span className="card__name">{item.name}</span>
                                             <div className="card__buy">
                                                 <p className="card__price-current">{item.priceCurrent}<span className="card__price-was">{item.priceWas}</span></p>
-                                                <button type="button" className="card__buy-cart"><img src="ui-icons/cart-white.svg" alt="" /></button>
+                                                <button type="button" className="card__buy-cart" onClick={() => addToCart(item)}><img src="ui-icons/cart-white.svg" alt="" /></button>
                                             </div>
                                         </div>
                                     </div >
