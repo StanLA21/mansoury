@@ -60,11 +60,11 @@ const navMenuData = [
     },
 ]
 /*_________________________________________navMenu-END_________________________*/
-function NavMenu() {
+function NavMenu({link}) {
     return (
         navMenuData.map((item) => (
             <li className="menu__item" key={item.name}>
-                <a href={item.href} className="menu__link" >{item.name}</a>
+                <a href={item.href} className="menu__link" onClick={link} >{item.name}</a>
             </li>
         ))
     )
@@ -137,6 +137,12 @@ function Header({ cart, setCart, addToCart, toggleCart, isCartOpen, increaseQuan
     const toggleMenu = () => {
         setIsMenuOpen(!isMenuOpen);
     }
+
+    const toggleLinkClick = () => {
+        setIsMenuOpen(false);
+    }
+
+
     const isBelow950 = useMediaQuery('(max-width: 950px)');
     const isBelow768 = useMediaQuery('(max-width: 768px)');
 
@@ -192,11 +198,11 @@ function Header({ cart, setCart, addToCart, toggleCart, isCartOpen, increaseQuan
                             <span></span>
                             <span></span>
                         </button>
-                        <a href="#" className="main__logo">Mansoury.</a>
+                        <a href="#" className="main__logo" onClick={toggleLinkClick}>Mansoury.</a>
                     </div>
                     <nav className={`main__menu menu ${isMenuOpen ? 'active' : ''}`}>
                         <ul className="menu__list">
-                            <NavMenu />
+                            <NavMenu link={toggleLinkClick} />
                         </ul>
                         {isBelow950 && <PromoSocial />}
                         {isBelow768 && (<div className="promo__info">
