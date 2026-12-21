@@ -92,6 +92,8 @@ function Header({ cart, setCart, addToCart, toggleCart, isCartOpen, increaseQuan
     const [cardCvv, setCardCvv] = useState('');
     const [cardDate, setCardDate] = useState('');
 
+    const [errorMessage, setErrorMessage] = useState({ cardNumber: false, cardCvv: false, cardDate: false })
+
     function isCardDateValid(cardDate) {
         const dateValid = (cardDate.replace(/\D/g, ''))
         if (dateValid.length !== 4) {
@@ -278,7 +280,7 @@ function Header({ cart, setCart, addToCart, toggleCart, isCartOpen, increaseQuan
                             </div>
                             <div className="payment__item">
                                 <label htmlFor="card-date">MM/YY</label>
-                                <InputMask type="text" placeholder='__/__' mask='__/__' showMask replacement={{ "_": /\d/ }} inputMode="numeric" value={cardDate} onChange={(e) => setCardDate(e.target.value)} name="card-date" id="card-date" className="payment__input payment__input-date" />
+                                <InputMask type="text" placeholder='__/__' mask='__/__' showMask replacement={{ "_": /\d/ }} inputMode="numeric" value={cardDate} onChange={(e) => { setCardDate(e.target.value); setErrorMessage(prev => ({ ...prev, cardDate: e.target.value.replace(/\D/g, '').length < 4 ? false : !isCardDateValid(e.target.value) })) }} name="card-date" id="card-date" className={`payment__input payment__input-date ${errorMessage.cardDate ? "input--error" : ""}`} />
                             </div>
                             <div className="payment__item">
                                 <label htmlFor="card-cvv">CVV</label>
